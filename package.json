@@ -1,0 +1,1 @@
+{"description":"news-image-20261203 r8 — THE WORLD IN ONE DAY: Thursday 3 December 2026 in one image (44 stories, 12 regions, 30 sources, 18 fields)","license":"MIT","main":"main.ts","name":"news-image-20261203-entry-r8","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
